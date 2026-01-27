@@ -4,56 +4,52 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a LaTeX-based project for typesetting sacred Bahá'í texts, particularly focused on bilingual editions with Persian/Arabic and English translations. The main outputs are PDF documents of religious texts including The Hidden Words, Seven Valleys, and other sacred writings.
+LaTeX project for typesetting sacred Bahá'í texts as bilingual editions (Persian/Arabic with English translations). Main outputs: Hidden Words, Seven Valleys, and other sacred writings.
 
-## Build System
+## Build Commands
 
-### Building PDFs
-- **Main build command**: `make` - Builds all PDF documents
-- **Individual PDFs**: `make [filename].pdf` (e.g., `make hidden-words.pdf`)
-- **Clean build artifacts**: `make clean`
+```bash
+make                    # Build all PDFs (hidden-words.pdf, memorize.pdf, rashh-i-ama.pdf, seven-valleys.pdf)
+make hidden-words.pdf   # Build individual PDF
+make clean              # Remove build artifacts
+nix build -f .          # Build with Nix (output: ./result/share/doc/pdf/)
+```
 
-### With Nix
-- **Build**: `nix build -f .`
-- Output location: `./result/share/doc/pdf/hidden-words.pdf`
+Requires XeLaTeX with full TeX distribution.
 
-### Requirements
-- XeLaTeX (required for Unicode and font support)
-- Full TeX distribution for proper font rendering and bilingual typesetting
+## Custom LaTeX Macros and Environments
 
-## Project Structure
+The bilingual documents use `arabxetex` package with these key constructs:
 
-### Main LaTeX Documents
-- `hidden-words.tex` - The Hidden Words bilingual edition
-- `seven-valleys.tex` - The Seven Valleys text
-- `memorize.tex` - Memorization-focused formatting
-- `rashh-i-ama.tex` - Rashḥ-i-'Amá text
-- `saeed.tex` - Additional sacred text
+### Environments
+- `\begin{orig}...\end{orig}` - Persian/Arabic original text (wraps `farsi[voc]`)
+- `\begin{trans}...\end{trans}` - English translation with spacing
+- `\begin{word}...\end{word}` - Two-column table for parallel text layout
+- `\begin{hafez}{CITE_KEY}{PAGE}...\end{hafez}` - Quotation block with citation (from `quotes.tex`)
 
-### Supporting Files
-- `hidden-words-glossary.tex` - Glossary for Persian/Arabic terms
-- `bahai.bib` - Bibliography file for citations
-- `template.tex` - Base template for documents
-- `fill.el` - Emacs configuration for text filling
+### Commands
+- `\ayat{persian_text}{english_text}` - Single verse with parallel translation
+- `\define{persian}{transliteration}{definition}` - Glossary entry (inline)
+- `\fulldefine{persian}{transliteration}{definition}` - Glossary entry (block quote)
+- `\heading{title}{number}` - Section heading
 
-### Auto-generated Files
-- `auto/` directory contains Emacs-generated configuration files for each document
+### Bahá'í Term Macros (from `quotes.tex`)
+`\Bahaullah`, `\AbdulBaha`, `\Bab`, `\ShoghiEffendi`, `\KitabAqdas`, `\KitabIqan`, `\Ridvan`, etc.
 
-### Data Files
-- `.txt` files contain source text in various languages (Persian, English)
-- `.tsv` files contain structured word data
+## Font Configuration
 
-## Key Features
+Documents require specific fonts with hardcoded paths:
+- **English**: GaramondPremrPro (user fonts directory)
+- **Arabic/Persian**: ScheherazadeNew (Nix fonts path in `/Library/Fonts/Nix Fonts/`)
 
-1. **Bilingual typesetting** - Documents display Persian/Arabic alongside English translations
-2. **Diacritical marks** - Proper rendering of Persian/Arabic diacriticals for pronunciation
-3. **Memorization aids** - Special formatting to help with text memorization
-4. **Glossaries** - Definitions for uncommon Persian/Arabic words
+## Document Structure Pattern
 
-## Working with LaTeX
+Bilingual documents follow this pattern:
+```latex
+\begin{word}
+\ayat{Persian text line 1}{English translation 1} \\
+\ayat{Persian text line 2}{English translation 2}
+\end{word}
+```
 
-When modifying or creating new documents:
-- Use XeLaTeX for proper Unicode and font support
-- Maintain the existing bilingual formatting patterns
-- Preserve diacritical accuracy in Persian/Arabic text
-- Follow the structure established in existing `.tex` files
+The `[voc]` option in `farsi` environments enables vocalization marks (diacritics).

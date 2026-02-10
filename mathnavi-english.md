@@ -17,8 +17,8 @@ A word or two would I utter of the mystery of everlasting life —
 That all souls might become beholden unto Thee,
 That all hearts might be maddened for Thee,
 
-That Thou mightest behold a world intoxicated and distraught,
-With spirits bearing their offering in either hand,
+Till all the world is drunk and crazed with love
+Their souls in hand, ready to be cast aside
 
 That when Thy bidding doth reach them, O Glory of the ages,
 They may scatter their very lives before Thy advent.
@@ -33,7 +33,7 @@ The drop seeketh from Thy ocean a river of paradise;
 Make of it a Kawthar, for Thou art the Sovereign most exalted.
 
 The mote hath become a suppliant for Thy light;
-Restore it, by Thy grace, beyond all how and why.
+Restore it, by Thy grace, beyond all why and wherefore.
 
 The seed hath opened its mouth toward heaven,
 That from Thy bounty glory may descend thereon.

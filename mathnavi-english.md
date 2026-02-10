@@ -14,7 +14,7 @@ Neither the world nor all creation hath brought forth a light like unto Thee.
 Were not the peoples veiled from Thy countenance,
 A word or two would I utter of the mystery of everlasting life —
 
-That all souls might become beholden unto Thee,
+That all souls might be pledged unto Thee,
 That all hearts might be maddened for Thee,
 
 Till all the world is drunk and crazed with love
@@ -73,10 +73,10 @@ That through Thy decree of "Be, and it is," all things may be made manifest.
 ## Section 2: Declaration of Purpose (Lines 63-116)
 
 O Thou Glory of the soul! In remembrance of Thy countenance
-Do I recount these intimations of Thy nature,
+Do I recount these subtleties of Thy nature,
 
 That I may uplift souls beyond reason,
-And behold the pearl of Thy love, though reason count it small,
+And behold who hath purchased the pearl of Thy love,
 
 That I may kindle a fire throughout the world
 And burn away the veils of the sanctified,
@@ -140,7 +140,7 @@ This spring hath no autumn following in its wake;
 All its flowers revolve about it ceaselessly.
 
 This is no spring that claimeth the soul;
-This is a spring that quickeneth all souls.
+This is a spring that planteth souls.
 
 That spring bringeth longing for the fair;
 This spring bringeth love of God.
@@ -182,7 +182,7 @@ Bodies wouldst thou see transfigured into spirit,
 And unto the spirit, each moment, victories manifold.
 
 This holy springtide of the Beloved, each moment,
-Hath a hundred utterances — yet where is the confidant to hear?
+Hath a hundred utterances — yet where is the intimate to hear?
 
 This utterance is sanctified beyond all speech;
 How shall these base ones attain unto its meaning?
@@ -233,7 +233,7 @@ Behold His tresses — like the salamander, they dwell in fire,
 Ever turning in the flame of the Beloved's countenance.
 
 The holy Nightingale, from separation from the Friend,
-Hath lamentations that burn through to the very core.
+Hath lamentations that burn through marrow and skin.
 
 Should it breathe but a sigh from the anguish of its own separation,
 It would cast a flame into the souls of the elect.
@@ -278,7 +278,7 @@ And rend the veil of possibility and being.
 Beside himself and inebriated, he cometh forth,
 As a candle within the glass of "unto Him we return."
 
-Since this thorn hath sprouted from Thy rose-garden,
+Since this thorn hath blossomed from Thy rose-garden,
 Bring forth from it a hundred rose-gardens.
 
 Inscribe upon each rose-garden a Name,
@@ -311,7 +311,7 @@ And free them from the fear of this and that."
 Spread the wings of meaning and take flight;
 Journey through the air of nearness unto Him.
 
-Nearness unto Him is of the soul, not in the taking of footsteps;
+Nearness unto Him is with the soul, not in the taking of footsteps;
 When thou journeyest with the soul, thou enterest eternity.
 
 Then to traverse in an instant the firmaments of being
@@ -397,7 +397,7 @@ Then from every rose make manifest the nightingale's intimation,
 And unfold unto kings the mystery of wine within the heart.
 
 For in this place, at this hour, the stranger is nigh;
-The confidant and the stranger here are as one.
+The intimate and the stranger here are as one.
 
 ---
 
@@ -412,7 +412,7 @@ That the shell may bring forth its pearls.
 The mysteries of knowledge innate remain yet unrevealed;
 The spiritual folding of the earth remaineth yet unspoken.
 
-Then, O thou who art drunken from the cup of vainglory,
+Then, O thou who art drunken from the cup of vain imagining,
 Transmute the fire of thy self into light,
 
 That thou mayest traverse the world in a single breath,
@@ -452,7 +452,7 @@ For should names soar upward for two hundred ages,
 They could not attain unto even the fragrance of His power.
 
 Whatsoever thine eye hath seen and thine ear hath heard —
-He is sanctified above them all, O man of rectitude.
+He is sanctified above them all, O thou who art rightly guided.
 
 Then with this ear and this eye, O thou bereft of sight,
 When shalt thou become aware of the secret of the Beloved?
@@ -552,7 +552,7 @@ Behold this candle of Thine, beset with trials,
 Amidst a whirlwind laden with affliction.
 
 Since from the lights of Thy beauty it hath drawn its radiance,
-Suffer it not to perish before the eyes of creation.
+Suffer it not to perish before the eyes of the contingent world.
 
 Since Thou hast made it bright, quench it not;
 Since Thou hast granted it awareness, render it not senseless.
@@ -570,7 +570,7 @@ O Thou through Whose wisdom a demon becometh as a houri,
 And through Whose command light dawneth from fire.
 
 Shouldst Thou will it, the wind becometh as oil —
-It feedeth the spirit and is turned to light.
+It feedeth the spirit and is itself a light.
 
 O Bahá'u'lláh, how Thy fire hath blazed —
 It hath consumed the harvest of the lovers' being.
@@ -686,7 +686,7 @@ This much I know: that from the twin tresses of the Friend
 There wafteth a perfume whereby the soul is offered up.
 
 The divine musk-pod hath been unsealed,
-And our soul, through His remembrance, hath become His confidant.
+And our soul, through His remembrance, hath become His intimate.
 
 O breeze of the spiritual dawn, blow forth;
 From the holy Sabá of the All-Merciful, blow forth,
@@ -889,10 +889,10 @@ Unto the atmosphere of the unity of the Sovereign Hú.
 Yet I fear lest thy foot should stumble,
 And evil fancy arise within thy judgment.
 
-It behooveth Me to set forth this meaning
+It behooveth me to set forth this meaning
 And tear from the heart the very root of misgiving.
 
-That thou fall not, through this utterance, into vainglory,
+That thou fall not, through this utterance, into vain imagining,
 And be delivered from pride, conceit, mischief, and tumult.
 
 Know that union with Him is naught but His revelation,
@@ -905,7 +905,7 @@ Seek, then, union with Him from thine own self, O Fair One,
 That henceforth thou mayest behold no separation from the Friend.
 
 Thou art thyself the storehouse of the divine treasure,
-Yet out of heedlessness thou runnest after these others.
+Yet out of heedlessness thou runnest after these twain.
 
 Until His attributes are made manifest within thee,
 Know thyself to dwell in separation and waywardness.
@@ -962,7 +962,7 @@ The royal crown he cast from his head in that instant;
 He became a servant and fell thereby into bondage.
 
 As a prey he fell into the hand of a hunter,
-Or as a straw caught in the breath of the wind.
+Or as a straw that fell into the breath of the wind.
 
 If there be a messenger to journey unto 'Iráq,
 To recount the anguish of separation and parting.

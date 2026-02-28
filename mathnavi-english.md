@@ -1,9 +1,5 @@
 # The Mathnaví of Bahá'u'lláh
 
-*Translated from the Persian into English in the style of Shoghi Effendi*
-
----
-
 ## Section 1: Invocation and Supplication (Lines 1-62)
 
 **He is the All-Glorious**
@@ -68,8 +64,6 @@ Give light unto this candle that the night hath quenched.
 A world subsisteth through Thee, for Thou art its very soul,
 That through Thy decree of "Be, and it is," all things may be made manifest.
 
----
-
 ## Section 2: Declaration of Purpose (Lines 63-116)
 
 O Thou Glory of the soul! In remembrance of Thy countenance
@@ -125,8 +119,6 @@ The consciousness of the birds of eternity, from Thine own.
 
 Waft the fragrance of the Shirt from the Egypt of the soul,
 And reveal here the Lote-Tree of Moses.
-
----
 
 ## Section 3: The Divine Spring (Lines 117-236)
 
@@ -250,8 +242,6 @@ Not a spring in whose wake cometh autumn.
 From this holy spring the spirit cometh forth,
 And from its air the light of Noah cometh forth.
 
----
-
 ## Section 4: Supplications, Caution, and Spiritual Traversal (Lines 237-308)
 
 He enthroneth the people of the Ark upon the firmament,
@@ -326,8 +316,6 @@ And find a pathway unto the realm of the Divine Presence —
 That thou mayest fathom the spiritual folding of the earth,
 And as a spirit soar upon its air.
 
----
-
 ## Section 5: Liberation from Self, the Two Khiḍrs, and the Hunt for Meaning (Lines 309-376)
 
 Since thou art at this hour caught in the snare of clay,
@@ -398,8 +386,6 @@ And unfold unto kings the mystery of wine within the heart.
 
 For in this place, at this hour, the stranger is nigh;
 The intimate and the stranger here are as one.
-
----
 
 ## Section 6: Annihilation of Names, New Eyes, and the Day That Never Ended (Lines 378-478)
 
@@ -505,8 +491,6 @@ That thou mayest quaff a cup from His bounty,
 That thou mayest fathom the mysteries of love,
 That thou mayest taste the Wine of eternity from love's own rivers.
 
----
-
 ## Section 7: Steadfastness, Divine Power, the Candle, and the Fire of Bahá'u'lláh (Lines 480-568)
 
 I turn not my face from the sword of these base ones,
@@ -599,8 +583,6 @@ O Thou Sovereign of the soul and Splendour of the body.
 Thou art the Nightingale of the spirit in the rose-garden of the spirit;
 Again Thou comest as the Host of the spirit.
 
----
-
 ## Section 8: The Falcon, the Staff, and the White Hand (Lines 570-640)
 
 The arm of the King is thine abode, O falcon of the soul;
@@ -674,8 +656,6 @@ This is the selfsame White Hand that bringeth forth the Command.
 
 In this Day the Paran of love hath dawned,
 For our Beloved hath rent the veil from His countenance.
-
----
 
 ## Section 9: The Beloved's Beauty and Its Effects (Lines 642-740)
 
@@ -777,8 +757,6 @@ The pearl of this hidden door have I pierced, O gentle friend —
 
 That the evil eye may not fall upon His countenance,
 That the stranger may not find the path unto His precincts.
-
----
 
 ## Section 10: Senses Consecrated, Love, the Heart as Throne, and Beyond Union and Separation (Lines 741-842)
 
@@ -1000,4 +978,7 @@ A well that hath neither end nor way of escape.
 Thy nightingale is ensnared within a cage,
 And by this cage the very passage of breath is sealed.
 
-[^1]: In the Persian, the word *maní* (منی, "selfhood") contains the letter *mím* (م). When the *mím* is removed — "consumed" — what remains is *ney* (نی, "reed-flute"). Thus the burning away of selfhood reveals the ney: the instrument through which the Divine Musician plays.
+[^1]: In the Persian, the word *maní* (منی, "selfhood") contains the letter
+    *mím* (م). When the *mím* is removed — "consumed" — what remains is *ney*
+    (نی, "reed-flute"). Thus the burning away of selfhood reveals the ney: the
+    instrument through which the Divine Musician plays.
